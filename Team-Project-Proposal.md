@@ -28,7 +28,7 @@ Inan et al.(Vassileva, Dahlquist, Wallin, & Campillo, 2013) studied on devices u
 
 Apart from devices, forms of visualised information have also been given considerable focus. Michael and Anna(Schwanzer & Fensel, 2010) have researched energy awareness service that could obtain more responses from users. Based on game on Facebook platform, virtually presenting a home, participants could interact with the system, so that their behaviour in the virtual world could reflect what they would do in the real world. Result show that users are responsive to real-time graph and are more likely to optimise their energy consumption in a long-term run. However, research by Kobus et al(Kobus, Mugge, & Schoormans, 2015) shows that only providing real-time feedback is not sufficient for fostering habitants’ behaviour, as it is largely influenced by frequency of use. Therefore, they suggested that systems should be designed for users to easy to access and use.
 
-###  Existing product
+##  Existing product
 Since Home Energy Management System has been commercially available(Dam, Bakker, & Hal, 2010) in the 1970s, lots of products have been invented to provide information of energy consumption for householders. Instead of solely offering feedback on electricity consumption, products have been optimised to potentially change users’ behaviour. Google, IBM and Microsoft have been put their products into market one after another, but they have to stop their projects as the results haven’t met their expectation.
 ### Smart Plug
 Smart plug (Marc, 2018)could be used to control devices, as well as be able to monitor energy use round the home. A smart phone App is often used with it for users to check energy consumption. It cannot be denied that an app-based product would be easier for users to get to know relevant information and able to control household appliances remotely. However, most of time, the data is not able to get access to some family members. For those who don’t have phones used frequently or aren’t good at using Apps, like children and elderly people, Smart Plug are unlikely to make difference on them.
@@ -113,7 +113,7 @@ Gelenbe, E., & Caseau, Y. (2015). The Impact of Information Technology on Energy
 1. [11]Marc, L.,These smart plugs are the best for tracking energy usage. (2018, May 10). Retrieved September 3, 2019, from Android Central website: https://www.androidcentral.com/which-smart-plugs-are-best-monitoring-energy-usage
 1. [12]Vassileva, I., Dahlquist, E., Wallin, F., & Campillo, J. (2013). Energy consumption feedback devices’ impact evaluation on domestic energy use. Applied Energy, 106, 314–320. https://doi.org/10.1016/j.apenergy.2013.01.059
 
-##  Appendix 1:
+#  Appendix 1:
 ### Interview questions:
 ( further questions could be added during the interview, according to interviewees’ answers)
 
@@ -139,7 +139,7 @@ Gelenbe, E., & Caseau, Y. (2015). The Impact of Information Technology on Energy
 
 
 
-## Appendix 2:
+# Appendix 2:
 ### Interview1:
 
 Q: Have you ever experienced the payment of electricity?
