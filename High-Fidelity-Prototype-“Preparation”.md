@@ -5,9 +5,11 @@ First of all, this part needs to show or simulate the family environment, and th
 the layout of room should be look like below：
 
 ![layout of home](https://i.imgur.com/FxmQgVo.png)
+
 there are some home applications design looks like below:
 for AC controller 
-![AC controller](https://i.imgur.com/A4l4cNv.png)
+
+![AC controller](https://i.imgur.com/A4l4cNv.png?1)
 
 for dryer
 
