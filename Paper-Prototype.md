@@ -5,6 +5,9 @@ The mobile display touch device mainly consists of a touchable display screen, w
 
 
 # Paper prototype-Design
+
+![](https://i.imgur.com/H3ruR6h.jpg)
+
 We came up with the idea of our design, and we made this real paper prototype. The first version of our paper prototype was designed for the most important function of the control panel. First of all, we designed the main interface of the control panel, which, like the overall design, is divided into three layers: energy-consuming appliances, appliances in a dormant state and appliances in normal operation. For graphic representation, our emoji and thumbnails of appliances. There are three types of emojis, and the gray state represents the appliances in the dormant state. Emojis with original colors are divided into unhappy emojis and happy emojis, which respectively represent dry energy consumption appliances and normal operation appliances. The thumbnail of home appliance also divides into 3 kinds, red home appliance thumbnail shows the home appliance that consumes a lot of energy, gray home appliance thumbnail shows the home appliance that is in dormancy state, the home appliance thumbnail of primitive color shows the home appliance that runs normally. All the operations on the operation panel will get some feedback in the display area of the appliance simulation.
 
 
@@ -31,6 +34,14 @@ This is the detailed data obtained through the questionnaire after the end of th
 ![](https://i.imgur.com/rgWxweK.png)
 
 ![](https://i.imgur.com/tvc7yYP.png)
+
+![](https://i.imgur.com/eQnuTGo.jpg)
+
+![](https://i.imgur.com/3KHvkKp.jpg)
+
+![](https://i.imgur.com/vovSZgg.jpg)
+
+![](https://i.imgur.com/Z2VkilF.jpg)
 
 After testing and investigating the paper prototype, we got a lot of conclusions through summarization and analysis.
 First of all, most of the interviewees accept this form of design, and they will be more likely to accept such a way of control. With the simplest design, we only have three operating areas left in the interface, which not only conveys the design concept that we have simplified, but also the data obtained through this research allows us to determine the overall design direction. 
