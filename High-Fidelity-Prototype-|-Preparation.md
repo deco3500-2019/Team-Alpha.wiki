@@ -39,9 +39,13 @@ for laundry
 In this area, the use of home appliances is mainly demonstrated through energy visualization. Through research, team member Edward found that for the average family, the detailed and professional use of electricity is not necessary, and family members often only need to know the results provided by the intelligent system rather than the process. Simple, easy-to-understand images are the best choice for the project, so the final emoji caught our attention.
 So we are going to use emoji to represent the use of electrical appliances at home:
 ![](https://i.imgur.com/SW2QTAy.png?1)
+
 we use angry emoji to represent this application is under high-energy consumption situation.
 
 ![](https://i.imgur.com/3KwhvcS.png)
+
 we use smile face to represent this home application  is under a eco-friendly situation
+
 ![](https://i.imgur.com/3KwhvcS.png)
+
 we use sleepy face to represent this home application is under a sleep mode
