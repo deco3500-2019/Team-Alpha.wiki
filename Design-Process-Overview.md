@@ -41,4 +41,10 @@ After making our high-fidelity prototype, we also found some users to test becau
 
 # Showcase:
 
+![](https://i.imgur.com/JY4arae.jpg)
+
+![](https://i.imgur.com/iHVdrOM.jpg)
+
+![](https://i.imgur.com/vA4NPhZ.jpg)
+
 Finally, we participated in the showcase, we did a lot for this showcase, we prepared two Posters, a Brochure, and a Video. So much of the relevant material is prepared to better introduce our prototype. Two posters are introduced and one is for publicity. We use bright colours to make people notice. Video Shooting We mainly focus on the presentation of features and the introduction of the background.
