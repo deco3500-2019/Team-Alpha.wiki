@@ -1,1 +1,2 @@
+Persona is designed to test our understanding of users. Focus on the typical and help decision making. Let us get the empathy of the user and resonate. The persona can help with our assessment design.
 ![](https://i.imgur.com/kCVxKQs.png)
